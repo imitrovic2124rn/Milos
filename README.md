@@ -2,19 +2,6 @@
 
 Miloš, a knight who served at Veyr’s flood-bell, returns to recover the Chronicle of the Nine Rivers. Six surviving folios connect the founding agreements, the Great Drowning, and the claims of the powers now occupying the kingdom.
 
-[Watch routes, optional crossings, map controls and verification](docs/watch/README.md)
-
-[ASCII Model Lab · F4 in development · live rigs and equipment](docs/model-lab/README.md)
-
-[ASCII art direction, matched Pressure Walk views and gameplay clips](docs/ascii/README.md)
-
-[Solid engraved characters, paired captures, editing and checks](docs/iron/README.md)
-
-[Locomotion tuning, transition rules, practice routes and matched clips](docs/locomotion/README.md)
-
-[Articulated characters, combat effects and before/after recordings](docs/motion/README.md)
-
-[Authored ASCII figures, Black Bell routes, gallery and checks](docs/tension/README.md)
 
 ## Run locally
 
